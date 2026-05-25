@@ -32,6 +32,7 @@ public class CustomerProfileTest {
 	        System.out.println(response.getBody().asString());
 	        System.out.println();
 	        System.out.println("ClientRegister is passed successfull");
+	        System.out.println("ClientRegister is failed successfull");
 	    
 
 	}
